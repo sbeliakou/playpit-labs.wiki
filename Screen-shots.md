@@ -1,5 +1,5 @@
 ## Login Page
-![](/images/login-window.png)
+![](login-window.png)
 
 ## Lab Windows
-![](/images/module-start.png)
+![](module-start.png)

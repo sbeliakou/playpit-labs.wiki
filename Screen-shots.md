@@ -7,3 +7,4 @@
 ![](success-window.png)
 ![](failure-window.png)
 ![](sample-quiz-1.png)
+![](progress.png)
